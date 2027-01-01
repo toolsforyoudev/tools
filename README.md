@@ -6,7 +6,7 @@ Small tools for the problems developers hit every day: working with AI, security
 | --- | --- |
 | [pastable](plugins/pastable) | Tables in Claude's replies cannot be pasted into Teams or WhatsApp |
 
-![Clicking the Teams button under a table in Claude Code, then pasting it into a Teams chat as a real table (chat is an illustration)](plugins/pastable/assets/demo.gif)
+![Clicking the Teams button under a table in Claude Code, then pasting it into a Teams chat as a real table (chat is an illustration)](plugins/pastable/assets/paste-into-teams.gif)
 
 ## Install a tool
 
