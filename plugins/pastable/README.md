@@ -51,6 +51,20 @@ Pastable runs inside Claude Code, so it does not depend on which terminal you us
 
 Built and tested with Claude Code 2.1.358 on macOS. The Windows and Linux paths have not been tried on real machines yet; please open an issue if one fails.
 
+## What this plugin can access
+
+When you install Pastable, Claude Code may warn that a hook "may approve or rewrite every tool call" and that it "couldn't check what this hook does". It can show this for plugins that run code. Pastable has no hook on tool calls, so it cannot approve, block or change them.
+
+| It does | Why |
+| --- | --- |
+| Reads the replies in your current session | To find tables |
+| Draws buttons under replies or above the prompt | To let you copy |
+| Notices when you send a prompt, without changing it | To clear the previous buttons |
+| Runs `osascript`, `powershell.exe`, `wl-copy` or `xclip` when you copy | To write to your clipboard |
+| Reads `OS`, `WSL_DISTRO_NAME`, `SSH_CONNECTION`, `SSH_TTY`, `WAYLAND_DISPLAY` and `DISPLAY` | To pick the right clipboard tool |
+
+It does not read your clipboard, open your project files or use the network. To check for yourself, read the three short files in [`hooks/`](hooks), or clone this repository and run `claude plugin validate plugins/pastable`, which lists every hook and call.
+
 ## Privacy
 
 Everything happens on your machine. Pastable makes no network requests, and writes to your clipboard only when you press a button or run the command.
