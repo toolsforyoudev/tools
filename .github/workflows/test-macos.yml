@@ -1,0 +1,26 @@
+# Started by hand: GitHub often has no free Mac, which would fail every push.
+name: Tests on macOS
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-latest
+    timeout-minutes: 10
+    steps:
+      # Pinned to a commit, so a moved tag cannot change what runs here.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install Claude Code
+        run: npm install --global @anthropic-ai/claude-code@2.1.358
+      - name: Validate the marketplace
+        run: claude plugin validate .
+      - name: Validate pastable
+        run: claude plugin validate plugins/pastable
+      - name: Test pastable
+        run: claude plugin test plugins/pastable
