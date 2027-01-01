@@ -2,7 +2,7 @@
 
 Copy tables from Claude's replies straight into Teams and WhatsApp.
 
-![Clicking the Teams button under a table in Claude Code, then the same table as it pastes into Teams and WhatsApp](assets/demo.gif)
+![Clicking the Teams button under a table in Claude Code, then pasting it into a Teams chat as a real table (chat is an illustration)](assets/demo.gif)
 
 Selecting a table in a terminal gives you box characters and broken lines. Pastable puts copy buttons under every table Claude writes:
 
