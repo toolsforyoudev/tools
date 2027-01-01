@@ -1,0 +1,12 @@
+{
+  "name": "toolsforyoudev",
+  "description": "Small tools that fix the daily problems of developers working with AI",
+  "owner": { "name": "toolsforyoudev" },
+  "plugins": [
+    {
+      "name": "pastable",
+      "source": "./plugins/pastable",
+      "description": "Copy tables from Claude's replies straight into Teams and WhatsApp"
+    }
+  ]
+}

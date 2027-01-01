@@ -1,0 +1,8 @@
+{
+  "name": "pastable",
+  "version": "0.1.0",
+  "description": "Copy tables from Claude's replies straight into Teams and WhatsApp",
+  "author": { "name": "toolsforyoudev", "url": "https://github.com/toolsforyoudev" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
